@@ -6,7 +6,7 @@ On-screen title card, about 5 seconds:
 
 **Harbor**  
 Nutrition and flare-watch companion  
-Level Up Inc. · Mark Yukhimets  
+Level Up World LLC · Mark Yukhimets  
 Synthetic demo. Not a real person. Not medical advice.
 
 Total target: about 4 minutes 30 seconds.

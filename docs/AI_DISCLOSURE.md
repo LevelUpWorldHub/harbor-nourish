@@ -22,7 +22,7 @@ Harbor does not claim that xAI is a covered health service or that `store: false
 
 This repository was implemented in Cursor with Grok 4.7 as the coding agent, at the request of the project owner. The agent scaffolded the Next.js app, wrote the journal, pattern engine, safety checks, tests, and these drafts, and checked them with unit tests and a browser pass.
 
-That is development assistance, not a clinical model. Before submission, Mark Yukhimets / Level Up Inc. should add, in their own words:
+That is development assistance, not a clinical model. Before submission, Mark Yukhimets / Level Up World LLC should add, in their own words:
 
 - Which parts a person designed, reviewed, changed, or rejected.
 - Who ran the prototype, and whether anyone with lived experience, a clinician, or a dietitian tried it. As of this draft, that engagement is [NOT YET DONE].
@@ -45,6 +45,6 @@ Avery Chen is an invented persona used for the demo and tests. The journal entri
 ## 5. Still to confirm before 8 January 2027
 
 - [NEEDS VERIFICATION] Current xAI model name, image limits (documented as JPEG/PNG, up to 20 MiB), retention, and whether `store: false` is honored for `grok-4.7`.
-- [NEEDS VERIFICATION] Whether Level Up Inc.’s xAI account terms allow a health-adjacent photo, even with symptoms excluded.
+- [NEEDS VERIFICATION] Whether Level Up World LLC’s xAI account terms allow a health-adjacent photo, even with symptoms excluded.
 - [NOT YET DONE] Human review of prompts and of the verifier’s word list by someone with clinical or lived-experience perspective.
 - [NOT YET DONE] A short statement of the team’s own work, in the narrative, next to this disclosure.

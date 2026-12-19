@@ -4,7 +4,7 @@ Harbor is a Phase 1 prototype for the [NIH NOURISH Autoimmunity Digital Health C
 
 The person stays in control. Harbor can suggest ingredients from a meal photo, but nothing is saved until they confirm it. Pattern notes cite their own logs. The app does not diagnose, prescribe, or tell them what to eat.
 
-Owner: Mark Yukhimets, Level Up Inc.
+Owner: Mark Yukhimets, Level Up World LLC
 
 ## What works in this prototype
 
