@@ -63,7 +63,7 @@ export default function PrivacyPage() {
         }}>{confirmDemo ? "Replace this journal with the synthetic demo" : `Load ${AVERY.name} synthetic demo`}</Button>
         <Button type="button" variant="destructive" onClick={() => setConfirmDelete(true)}>Delete journal on this device</Button>
       </div>
-      <p className="text-muted-foreground">Prototype by Level Up Inc. for the NIH NOURISH Autoimmunity Digital Health Challenge.</p>
+      <p className="text-muted-foreground">Prototype by Level Up World LLC for the NIH NOURISH Autoimmunity Digital Health Challenge.</p>
       <Dialog open={confirmDelete} onOpenChange={setConfirmDelete}>
         <DialogContent className="max-w-lg text-base">
           <DialogHeader>

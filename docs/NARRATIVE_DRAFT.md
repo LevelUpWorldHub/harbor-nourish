@@ -1,6 +1,6 @@
 # Phase 1 narrative draft
 
-**Header for the submission PDF:** Level Up Inc. · Team leader: Mark Yukhimets · Idea title: Harbor
+**Header for the submission PDF:** Level Up World LLC · Team leader: Mark Yukhimets · Idea title: Harbor
 
 **Status:** Draft for the owner to edit, format, and verify. It is not the submission PDF. The challenge requires one English PDF, at most 6 pages, 11-point Calibri, 1-inch margins, and the page limit includes references, figures, and tables. [Confirm the template and portal clock before submission.] Deadline stated on nourishchallenge.org and the NIH announcement: **8 January 2027, 8:00 PM ET (5:00 PM PT).**
 
@@ -72,7 +72,7 @@ The prototype runs as a Next.js and TypeScript progressive web app. Meals, check
 
 **Maintenance.** The pattern rules and the claim list are ordinary TypeScript with tests. There is no model fine-tune to host. Ongoing cost is the owner’s time plus xAI calls only when a person opts in.
 
-**Eligibility still to confirm.** [NEEDS VERIFICATION] Level Up Inc. is incorporated and has its primary place of business in the United States; the submitting individuals are U.S. citizens or permanent residents; no one on the team is a federal employee acting in scope or a challenge judge; federal grant or contract funds are not used to build the submission. Registration on nourishchallenge.org is [NOT YET DONE].
+**Eligibility still to confirm.** [NEEDS VERIFICATION] Level Up World LLC is incorporated and has its primary place of business in the United States; the submitting individuals are U.S. citizens or permanent residents; no one on the team is a federal employee acting in scope or a challenge judge; federal grant or contract funds are not used to build the submission. Registration on nourishchallenge.org is [NOT YET DONE].
 
 ## 5. Innovation
 
@@ -113,4 +113,4 @@ Do not leave this list in the PDF unless each item has been opened and cited cor
 - [ ] Format this draft to the 6-page rules after the edits. Cut, do not shrink the font.
 - [ ] Record the video from `docs/DEMO_SCRIPT.md`.
 - [ ] Re-read every number and citation.
-- [ ] Add a first-person note of what Mark Yukhimets and Level Up Inc. did, separate from the coding agent.
+- [ ] Add a first-person note of what Mark Yukhimets and Level Up World LLC did, separate from the coding agent.
